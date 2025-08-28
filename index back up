@@ -1,0 +1,33 @@
+@page 
+@model IndexModel
+@{
+    ViewData["Title"] = "LRO Form";
+}
+
+<div class="form-container">
+    <h1 class="form-header">Land Registry Services</h1>
+
+    <div class="form-content">
+
+        <form id="LRSForm" form method="post" enctype="multipart/form-data">
+            <div class="form-section">
+                <partial name="./FormPart1" />
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart2" />
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart3" />
+            </div>
+            <div class="form-section" style="margin-top: 20px;">
+                <button type="submit" class="upload-btn" onclick="validateForm(event)">Submit</button>
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart4" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="~/js/validation.js"></script>
+

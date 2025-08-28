@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="LandRegistryServices" xml:space="preserve">
+    <value>Services d’enregistrement immobilier</value>
+    <comment/>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Soumettre</value>
+    <comment/>
+  </data>
+  <data name="PageTitle" xml:space="preserve">
+    <value>Formulaire du bureau d’enregistrement immobilier</value>
+    <comment/>
+  </data>
+  <data name="FormDescription" xml:space="preserve">
+    <value>Vous pouvez utiliser ce formulaire pour soumettre des plans architecturaux ou structurels de condominium si le personnel d’enregistrement immobilier vous a fourni un numéro de plan de condominium. Tous les champs doivent être remplis pour soumettre avec succès les feuilles de schéma.</value>
+    <comment/>
+  </data>
+  <data name="ContactInformation" xml:space="preserve">
+    <value>Coordonnées</value>
+    <comment/>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Nom de l’entreprise</value>
+    <comment/>
+  </data>
+  <data name="SubmitterName" xml:space="preserve">
+    <value>Nom du demandeur</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmail" xml:space="preserve">
+    <value>Adresse courriel du demandeur</value>
+    <comment/>
+  </data>
+  <data name="LRO#" xml:space="preserve">
+    <value>Nᵒ du Bureau d’enregistrement immobilier</value>
+    <comment/>
+  </data>
+  <data name="Type/Select" xml:space="preserve">
+    <value>Taper/Sélectionner</value>
+    <comment/>
+  </data>
+  <data name="Plan#" xml:space="preserve">
+    <value>Nᵒ du plan</value>
+    <comment/>
+  </data>
+  <data name="PIN#" xml:space="preserve">
+    <value>NIP</value>
+    <comment/>
+  </data>
+  <data name="UploadInformation" xml:space="preserve">
+    <value>Téléversement de renseignements</value>
+    <comment/>
+  </data>
+  <data name="UploadDescription" xml:space="preserve">
+    <value>Indiquez le numéro de référence et le nombre de pages de chaque plan téléversé. Assurez-vous que le bon numéro de plan figure sur chaque page de votre document PDF.</value>
+    <comment/>
+  </data>
+  <data name="StructuralPlan" xml:space="preserve">
+    <value>Plan structurel</value>
+    <comment/>
+  </data>
+  <data name="Part#" xml:space="preserve">
+    <value>Nᵒ de référence</value>
+    <comment/>
+  </data>
+  <data name="#Pages" xml:space="preserve">
+    <value>Nᵇʳᵉ de page</value>
+    <comment/>
+  </data>
+  <data name="ArchitecturalPlan" xml:space="preserve">
+    <value>Plan architectural</value>
+    <comment/>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Nous joindre</value>
+    <comment/>
+  </data>
+  <data name="EmailInquiriesMessage" xml:space="preserve">
+    <value>Pour toute question concernant la soumission de votre plan, envoyez un courriel à:</value>
+    <comment/>
+  </data>
+  <data name="LandRegistryInquiriesMessage" xml:space="preserve">
+    <value>Pour toute autre question sur le registre immobilier, visitez la page </value>
+    <comment/>
+  </data>
+  <data name="OverviewOfLandRegistryLinkText" xml:space="preserve">
+    <value>Vue d’ensemble du registre immobilier</value>
+    <comment/>
+  </data>
+  <data name="OnOntario.ca" xml:space="preserve">
+    <value>sur le site Ontario.ca.</value>
+    <comment/>
+  </data>
+  <data name="Accessibility" xml:space="preserve">
+    <value>Accessibilité</value>
+    <comment/>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Confidentialité</value>
+    <comment/>
+  </data>
+  <data name="CopyrightMessage" xml:space="preserve">
+    <value>© Imprimeur du Roi pour l’Ontario, 2012–25</value>
+    <comment/>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Erreur</value>
+    <comment/>
+  </data>
+  <data name="RequestErrorMessage" xml:space="preserve">
+    <value>Un problème est survenu.</value>
+    <comment/>
+  </data>
+  <data name="FieldMissingErrorMessage" xml:space="preserve">
+    <value>Un ou plusieurs champs sont vides.</value>
+    <comment/>
+  </data>
+  <data name="EmailInvalidErrorMessage" xml:space="preserve">
+    <value>Le champ de l’adresse courriel est vide ou le format de l’adresse courriel est invalide.</value>
+    <comment/>
+  </data>
+  <data name="MissingFilesErrorMessage" xml:space="preserve">
+    <value>Aucun fichier sélectionné.</value>
+    <comment/>
+  </data>
+  <data name="ThereIsAProblem" xml:space="preserve">
+    <value>Un problème est survenu.</value>
+    <comment/>
+  </data>
+  <data name="ErrorsWereFoundMessage" xml:space="preserve">
+    <value>Des erreurs ont été détectées sur cette page:</value>
+    <comment/>
+  </data>
+  <data name="SubmissionComplete" xml:space="preserve">
+    <value>Votre soumission est terminée.</value>
+    <comment/>
+  </data>
+  <data name="SumissionConfirmationMessage" xml:space="preserve">
+    <value>Votre soumission a été acceptée et vous recevrez bientôt une confirmation par courriel.</value>
+    <comment/>
+  </data>
+  <data name="ChooseFiles" xml:space="preserve">
+    <value>Sélectionner des fichiers</value>
+    <comment/>
+  </data>
+  <data name="NoFileChosen" xml:space="preserve">
+    <value>Aucun fichier sélectionné</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmailSubject" xml:space="preserve">
+    <value>Confirmation de la soumission du plan de condominium numéro {0}</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmailContent" xml:space="preserve">
+    <value>Nous vous remercions d’avoir utilisé le portail de soumission de plans architecturaux ou structurels de condominium.{1}
+Votre plan architectural ou structurel de condominium a été téléversé avec succès. Le personnel des Services d’enregistrement immobilier examinera votre soumission. En cas de problème, il vous contactera en utilisant les renseignements fournis sur le formulaire de soumission.{1}
+Pour fournir une rétroaction sur ce service, envoyez un courriel à : plansubmissions@ontario.ca.{1}
+Merci</value>
+    <comment/>
+  </data>
+</root>

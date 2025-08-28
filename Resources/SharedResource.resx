@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="LandRegistryServices" xml:space="preserve">
+    <value>Land Registry Services</value>
+    <comment/>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Submit</value>
+    <comment/>
+  </data>
+  <data name="PageTitle" xml:space="preserve">
+    <value>LRO Form</value>
+    <comment/>
+  </data>
+  <data name="FormDescription" xml:space="preserve">
+    <value>This form may be used to submit the Condominium Architectural and/or Structural plans if land registration staff have provided you the Condominium Plan Number. All fields must be completed to submit the drawing sheets successfully.</value>
+    <comment/>
+  </data>
+  <data name="ContactInformation" xml:space="preserve">
+    <value>Contact Information</value>
+    <comment/>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Company Name</value>
+    <comment/>
+  </data>
+  <data name="SubmitterName" xml:space="preserve">
+    <value>Submitter Name</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmail" xml:space="preserve">
+    <value>Submitter Email</value>
+    <comment/>
+  </data>
+  <data name="LRO#" xml:space="preserve">
+    <value>LRO #</value>
+    <comment/>
+  </data>
+  <data name="Type/Select" xml:space="preserve">
+    <value>Type/Select</value>
+    <comment/>
+  </data>
+  <data name="Plan#" xml:space="preserve">
+    <value>Plan #</value>
+    <comment/>
+  </data>
+  <data name="PIN#" xml:space="preserve">
+    <value>PIN #</value>
+    <comment/>
+  </data>
+  <data name="UploadInformation" xml:space="preserve">
+    <value>Upload Information</value>
+    <comment/>
+  </data>
+  <data name="UploadDescription" xml:space="preserve">
+    <value>Provide the part number and number of pages in each plan upload. Please ensure the correct plan number is noted on each page of your PDF document.</value>
+    <comment/>
+  </data>
+  <data name="StructuralPlan" xml:space="preserve">
+    <value>Structural Plan</value>
+    <comment/>
+  </data>
+  <data name="Part#" xml:space="preserve">
+    <value>Part #</value>
+    <comment/>
+  </data>
+  <data name="#Pages" xml:space="preserve">
+    <value># of Pages</value>
+    <comment/>
+  </data>
+  <data name="ArchitecturalPlan" xml:space="preserve">
+    <value>Architectural Plan</value>
+    <comment/>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Contact Us</value>
+    <comment/>
+  </data>
+  <data name="EmailInquiriesMessage" xml:space="preserve">
+    <value>For inquiries related to your plan submission please email:</value>
+    <comment/>
+  </data>
+  <data name="LandRegistryInquiriesMessage" xml:space="preserve">
+    <value>For other Land Registry inquiries please visit </value>
+    <comment/>
+  </data>
+  <data name="OverviewOfLandRegistryLinkText" xml:space="preserve">
+    <value>Overview of Land Registry</value>
+    <comment/>
+  </data>
+  <data name="OnOntario.ca" xml:space="preserve">
+    <value>on Ontario.ca</value>
+    <comment/>
+  </data>
+  <data name="Accessibility" xml:space="preserve">
+    <value>Accessibility</value>
+    <comment/>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>Privacy</value>
+    <comment/>
+  </data>
+  <data name="CopyrightMessage" xml:space="preserve">
+    <value>© King’s Printer for Ontario, 2012-25</value>
+    <comment/>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+    <comment/>
+  </data>
+  <data name="RequestErrorMessage" xml:space="preserve">
+    <value>An error occurred while processing your request.</value>
+    <comment/>
+  </data>
+  <data name="FieldMissingErrorMessage" xml:space="preserve">
+    <value>One or more fields are blank.</value>
+    <comment/>
+  </data>
+  <data name="EmailInvalidErrorMessage" xml:space="preserve">
+    <value>Email field is blank or invalid email format.</value>
+    <comment/>
+  </data>
+  <data name="MissingFilesErrorMessage" xml:space="preserve">
+    <value>No files are selected.</value>
+    <comment/>
+  </data>
+  <data name="ThereIsAProblem" xml:space="preserve">
+    <value>There is a problem</value>
+    <comment/>
+  </data>
+  <data name="ErrorsWereFoundMessage" xml:space="preserve">
+    <value>Errors were found on this page:</value>
+    <comment/>
+  </data>
+  <data name="SubmissionComplete" xml:space="preserve">
+    <value>Your Submission is complete</value>
+    <comment/>
+  </data>
+  <data name="SumissionConfirmationMessage" xml:space="preserve">
+    <value>Your submission was successful, you will receive a confirmation email shortly.</value>
+    <comment/>
+  </data>
+  <data name="ChooseFiles" xml:space="preserve">
+    <value>Choose Files</value>
+    <comment/>
+  </data>
+  <data name="NoFileChosen" xml:space="preserve">
+    <value>No file chosen</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmailSubject" xml:space="preserve">
+    <value>Condominium Plan #{0} Submission Confirmation</value>
+    <comment/>
+  </data>
+  <data name="SubmitterEmailContent" xml:space="preserve">
+    <value>Thank you for using the Condominium Architectural and/or Structural plans submission portal.{1}
+    Your Condominium Architectural and/or Structural plan has been successfully uploaded. Land Registration Services staff will review your submission. If there are any issues, they will contact you using the information provided on the submission form.{1}
+    To provide feedback on this service, please email plansubmissions@ontario.ca.{1}
+    Thank you</value>
+    <comment/>
+  </data>
+  <data name="ReviewerEmailSubject" xml:space="preserve">
+    <value>Review Required: Condominium Plan #{0} Submission | Examen requis : Soumission du plan de condominium numéro {0}</value>
+    <comment>The reviewer email should include french and english, so both are included here</comment>
+  </data>
+  <data name="ReviewerEmailContent" xml:space="preserve">
+    <value>A Condominium Architectural and/or Structural plan #{0} has been submitted.{1}
+    Please review it and contact the client using the provided information for any issue or if resubmission is needed.{1}
+    Thank you{1}
+    _____________________________________________________________________________________
+    {1}
+    Un plan architectural ou structurel (numéro {0}) de condominium a été soumis.{1}
+    Veuillez l’examiner et contacter le client en cas de problème en utilisant les renseignements fournis ou si une nouvelle soumission est nécessaire.{1}
+    Merci</value>
+    <comment>The reviewer email should include french and english, so both are included here</comment>
+  </data>
+</root>

@@ -1,0 +1,34 @@
+.ontario-header__container {
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+
+.ontario-application-header {
+    display: flex;
+    width: 100%;
+}
+
+.ontario-application-header__logo {
+    margin-left: 195px; 
+}
+
+.ontario-application-header__logo img {
+    width: 150px;
+    height: auto;
+}
+
+.ontario-application-header__lang-toggle {
+    margin-left: auto;
+    color: white;
+    font-weight: 600;
+    position: relative;
+    top: 17px; 
+    left: -220px;
+    font-size: 16px;
+}
+
+.ontario-application-header__lang-toggle a {
+    color: #fff;
+    text-decoration: none;
+}

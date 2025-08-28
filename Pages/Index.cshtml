@@ -1,0 +1,43 @@
+﻿@page 
+@model IndexModel
+@{
+    ViewData["Title"] = Localizer["PageTitle"];
+}
+
+<script>
+    const translations = {
+        fieldMissingErrorMessage: "@Localizer["FieldMissingErrorMessage"]",
+        emailInvalidErrorMessage: "@Localizer["EmailInvalidErrorMessage"]",
+        missingFilesErrorMessage: "@Localizer["MissingFilesErrorMessage"]",
+        thereIsAProblem: "@Localizer["ThereIsAProblem"]",
+        errorsWereFoundMessage: "@Localizer["ErrorsWereFoundMessage"]",
+        submissionComplete: "@Localizer["SubmissionComplete"]",
+        submissionConfirmationMessage: "@Localizer["SumissionConfirmationMessage"]"
+    }
+</script>
+<script src="~/js/validation.js"></script>
+
+<div class="form-container">
+    <h1 class="form-header">@Localizer["LandRegistryServices"]</h1>
+
+    <div class="form-content">
+
+        <form id="LRSForm" form method="post" enctype="multipart/form-data">
+            <div class="form-section">
+                <partial name="./FormPart1" />
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart2" />
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart3" />
+            </div>
+            <div class="form-section" style="margin-top: 20px;">
+                <button type="submit" class="upload-btn" onclick="validateForm(event)">@Localizer["Submit"]</button>
+            </div>
+            <div class="form-section">
+                <partial name="./FormPart4" />
+            </div>
+        </form>
+    </div>
+</div>

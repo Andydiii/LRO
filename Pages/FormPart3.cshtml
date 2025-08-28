@@ -1,0 +1,130 @@
+@model IndexModel
+<div class="upload-container">
+    <h3 class="upload-title">@Localizer["UploadInformation"]</h3>
+    <p class="upload-description">@Localizer["UploadDescription"]</p>
+ 
+    @* <form method="post" enctype="multipart/form-data"> *@
+        <div class="upload-row">
+            <label class="upload-label">@Localizer["StructuralPlan"]: </label>
+            <div style="margin-left: 15px; margin-top:5px">
+                <span style ="margin-left:28px">@Localizer["Part#"]</span>
+                <input style="margin-left: 5px; margin-top: 5px" type="number" class="ontario-input upload-input" asp-for="StructuralPartNumber" value="" min="1" max="99" required oninput="validInput(this)" />
+                <span style="margin-left: 5px; margin-top: 8px">@Localizer["#Pages"]</span>
+                <input style="margin-left: 5px; margin-top: 5px" type="number" class="ontario-input upload-input" asp-for="StructuralPages" value="" min="1" max="99" required oninput="validInput(this)" />
+            </div>
+        </div>
+
+        <div class="upload-row">
+            <label class="upload-label">@Localizer["ArchitecturalPlan"]:</label>
+            <div style="margin-left: 22px; margin-top: 5px">
+                <span>@Localizer["Part#"]</span>
+                <input style="margin-left: 5px; margin-top: 5px" type="number" class="ontario-input upload-input" asp-for="ArchitecturalPartNumber" value="" min="1" max="99" required oninput="validInput(this)" />
+                <span style="margin-left: 5px; margin-top: 8px">@Localizer["#Pages"]</span>
+                <input style="margin-left: 5px; margin-top: 5px" type="number" class="ontario-input upload-input" asp-for="ArchitecturalPages" value="" min="1" max="99" required oninput="validInput(this)" />
+            </div>
+        </div>
+        
+
+        @* added *@
+        <label for="fileInput" class="btn btn-light" style="border-color: lightslategray;">@Localizer["ChooseFiles"]</label>
+        <p id="noFileChosenLabel" style="display:inline-block;">@Localizer["NoFileChosen"]</p>
+        <input type="file" id="fileInput" name="UploadedFiles" style="display:none;" multiple/>
+        <div id="fileList"></div>
+
+
+        <script>
+            let selectedFiles = [];
+
+            document.getElementById("fileInput").addEventListener("change", function (event) {
+                let files = Array.from(event.target.files);
+
+                files.forEach(file => {
+                    let fileId = `${file.name}-${Date.now()}`;
+                    selectedFiles.push({ 
+                        name: file.name, 
+                        status: "loading", 
+                        id: fileId,
+                        size: file.size,
+                        progress: 0
+                    });
+
+                    updateFileList(); // Update UI immediately
+
+                    // Simulate file processing (replace this with actual upload logic)
+                    simulateUpload(fileId, file.size);
+                    document.getElementById("noFileChosenLabel").hidden = true;
+                });
+            });
+
+            function simulateUpload(fileId, fileSize) {
+                const totalChunks = Math.ceil(fileSize / (20 * 1024 * 1024)); // 20MB chunks
+                let currentChunk = 0;
+
+                const interval = setInterval(() => {
+                    currentChunk++;
+                    const progress = Math.min(100, (currentChunk / totalChunks) * 100);
+                    
+                    let fileIndex = selectedFiles.findIndex(f => f.id === fileId);
+                    if (fileIndex !== -1) {
+                        selectedFiles[fileIndex].progress = progress;
+                        if (progress >= 100) {
+                            selectedFiles[fileIndex].status = "done";
+                            clearInterval(interval);
+                        }
+                        updateFileList();
+                    }
+                }, 1000); // Update every second
+            }
+
+            function updateFileList() {
+                let fileListContainer = document.getElementById("fileList");
+                fileListContainer.innerHTML = "";
+
+                selectedFiles.forEach(file => {
+                    let fileElement = document.createElement("div");
+                    fileElement.style.display = "flex";
+                    fileElement.style.alignItems = "center";
+                    fileElement.style.gap = "8px";
+                    fileElement.style.marginBottom = "10px";
+
+                    let fileName = document.createElement("span");
+                    fileName.textContent = file.name;
+                    fileName.style.flex = "1";
+
+                    let progressContainer = document.createElement("div");
+                    progressContainer.style.width = "200px";
+                    progressContainer.style.height = "20px";
+                    progressContainer.style.backgroundColor = "#f0f0f0";
+                    progressContainer.style.borderRadius = "10px";
+                    progressContainer.style.overflow = "hidden";
+
+                    let progressBar = document.createElement("div");
+                    progressBar.style.width = `${file.progress}%`;
+                    progressBar.style.height = "100%";
+                    progressBar.style.backgroundColor = file.status === "done" ? "#4CAF50" : "#2196F3";
+                    progressBar.style.transition = "width 0.3s ease-in-out";
+
+                    progressContainer.appendChild(progressBar);
+
+                    let statusIcon = document.createElement("span");
+                    statusIcon.textContent = file.status === "done" ? "✓" : "⟳";
+                    statusIcon.style.color = file.status === "done" ? "#4CAF50" : "#2196F3";
+
+                    fileElement.appendChild(fileName);
+                    fileElement.appendChild(progressContainer);
+                    fileElement.appendChild(statusIcon);
+
+                    fileListContainer.appendChild(fileElement);
+                });
+            }
+
+            // Function to allow max of 2 digits
+            function validInput(input) {
+                input.value = input.value.replace(/[^0-9]/g, '');
+                if (input.value.length > 2) {
+                    input.value = input.value.slice(0, 2);
+                }
+            }
+        </script>
+    @* </form> *@
+</div>

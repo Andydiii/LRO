@@ -1,0 +1,373 @@
+
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.btn-form-control,
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  height: 100%;
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+}
+
+.container {
+  min-height: 100%;
+  flex: 1;
+}
+
+.form-container {
+  width: 75%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+.form-header {
+  font-size: 20px;
+  margin-top: 20px;
+  text-align: left;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.form-section {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+/* Aadit */
+.form-container {
+  margin-left: 50px;
+}
+
+.form-title {
+  font-family: Raleway, sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 20px;
+  margin-left: -100.5px;
+}
+
+.form-label {
+  font-family: Raleway, sans-serif;
+  font-size: 16px;
+  margin-bottom: 0;
+  margin-left: -100.5px;
+}
+
+
+.custom-input {
+  
+  height: 30px;
+  /*width: calc(100% - 20px);
+  padding-left: 10px;
+  font-size: 14px; */
+  
+}
+
+.ontario-input {
+  width: calc(100% - 20px);
+  padding-left: 10px;
+  margin-bottom: 10px;
+  border: 1.7px solid #4a4a4a;
+  border-radius: 3px;
+  max-width: 90%;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.custom-select {
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18"><path fill="black" d="M7 10l5 5 5-5H7z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 18px;
+  cursor: pointer;
+  padding-right: 30px;
+}
+
+/* Andy's css */
+.upload-container {
+  max-width: 700px;
+  font-family: Raleway, sans-serif;
+  color: #222;
+  margin-left: 50px;
+  margin-top: 35px;
+}
+
+.upload-title {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.upload-description {
+  display: inline-block;
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+  white-space: normal;
+  word-break: normal;
+}
+
+.upload-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.upload-label {
+  font-weight: bold;
+  min-width: 120px;
+}
+
+
+.upload-file {
+  margin: 10px 0;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.upload-btn {
+  background-color: #002d62;
+  color: white;
+  margin-left: 50px;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.upload-btn:hover {
+  background-color: #001a40;
+}
+
+.upload-input {
+  
+  width: 60px;
+  /* padding-left: 10px;
+  font-size: 14px; */
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/*Eric CSS*/
+.flex-container {
+  display: flex;
+  margin-top: 30px;
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+}
+
+.flex-item {
+  margin-left: 50px;
+  max-width: 700px;
+  text-align: left;
+}
+
+.form-container {
+  margin-left: 140px;
+  font-family: Raleway, sans-serif;
+  margin-top: 0px;
+  padding-top: 0px;
+}
+
+.form-header {
+  font-family: Raleway, sans-serif;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+/* Error Handling Popup */
+.ontario-alert--error {
+  border-left: 4px solid #cd0000; /* Bold red line */
+  border-radius: 4px;
+  background-color: #fceff0;
+  padding: 16px;
+  margin-top: 10px;
+  max-width: 600px; /* Prevents excess space */
+}
+
+.ontario-alert__header {
+  display: flex;
+  gap: 10px;
+}
+
+.ontario-alert__header-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: #cd0000; /* Ensure icon is red */
+}
+
+.ontario-alert__header-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+}
+
+.ontario-alert__body {
+  margin-top: 8px;
+  font-size: 16px;
+  color: black;
+  margin-left: 34px;
+}
+
+.ontario-alert__body ul {
+  padding-left: 20px;
+  margin-left: -3px;
+}
+
+.ontario-alert__body ul li a {
+  color: #cd0000;
+  text-decoration: underline;
+}
+
+.ontario-alert__body ul li a:hover {
+  color: #6b0000;
+}
+
+.ontario-alert__header-title {
+  margin-top: 3px;
+}
+
+.ontario-alert {
+  margin-left: -98px;
+  margin-bottom: 35px;
+}
+
+/* for loading icon */
+.ontario-loading-indicator__overlay {
+  position: relative; /* Ensure it's only applied to the file upload area */
+  width: auto;
+  display: inline-flex; /* Keep it inline with the filename */
+  background-color: transparent;
+  align-items: center;
+  gap: 8px; /* Adjust spacing between text and spinner */
+}
+
+.ontario-loading-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px; /* Space between spinner and text */
+}
+
+/* Reduce spinner size */
+.ontario-loading-indicator__spinner {
+  animation: rotator 1.5s linear infinite;
+  width: 1.2rem; /* Make it smaller */
+  height: 1.2rem;
+  margin-top: 5px; /* Moves it down */
+}
+
+/* Ensure loading icon appears only when active */
+.ontario-loading-indicator__overlay[aria-hidden="false"] {
+  display: inline-flex; /* Ensure it appears inline */
+}
+.ontario-loading-indicator__overlay[aria-hidden="true"] {
+  display: none;
+}
+
+.ontario-loading-indicator p {
+  color: #4d4d4d;
+  font-family: "Raleway", "Open Sans", "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  word-spacing: 0.025rem;
+  margin: 0.75rem 0 0;
+}
+
+/* Keep animation consistent */
+.ontario-loading-indicator__spinner circle {
+  stroke-dasharray: 1, 200;
+  stroke-dashoffset: 0;
+  stroke-linecap: round;
+  stroke: #4d4d4d;
+  animation: dash 1.5s ease-in-out infinite;
+}
+
+@keyframes rotator {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes dash {
+  0% {
+    stroke-dasharray: 1, 200;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -35px;
+  }
+  100% {
+    stroke-dasharray: 89, 200;
+    stroke-dashoffset: -124px;
+  }
+}
+
+.ontario-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  stroke-width: 0;
+  stroke: currentColor;
+  fill: currentColor;
+  vertical-align: middle;
+  overflow: hidden;
+  margin-bottom: 2px;
+}
+
+.containerforsuccessmsg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-containerforSuccess {
+  display: flex;
+  justify-content: center;
+}
+
+.ontario-alert--success {
+  flex: 1;
+  border-left: 4px solid #118847; /* Bold red line */
+  border-radius: 4px;
+  background-color: #e5f0e9;
+  padding: 16px;
+  margin-top: 50px;
+  margin-left: 80px; 
+  margin-bottom: 20px;
+}
+
+.ontario-alert--success svg {
+  fill: #118847;
+}
+
+
+
+
